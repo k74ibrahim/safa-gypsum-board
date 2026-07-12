@@ -14,10 +14,10 @@
     --luxury-gold: #D4A017;
     --construction-orange: #FF6B00;
     --accent-blue: #0066CC;
-    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
-    --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.12);
-    --shadow-lg: 0 16px 48px rgba(0, 0, 0, 0.16);
-    --shadow-xl: 0 20px 64px rgba(0, 0, 0, 0.2);
+    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.10);
+    --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.14);
+    --shadow-lg: 0 16px 48px rgba(0, 0, 0, 0.18);
+    --shadow-xl: 0 20px 64px rgba(0, 0, 0, 0.4);
 }
 
 html {
