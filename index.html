@@ -23,6 +23,46 @@
     
     <!-- Custom CSS -->
     <link href="style.css" rel="stylesheet">
+    <style>
+        .product-image {
+            position: relative;
+            cursor: zoom-in;
+        }
+
+        .product-image img {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .product-image.expanded {
+            cursor: zoom-out;
+        }
+
+        .product-image.expanded img {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: auto;
+            height: auto;
+            max-width: 90vw;
+            max-height: 90vh;
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.35);
+            z-index: 1050;
+        }
+
+        .product-image.expanded::after {
+            content: '';
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.65);
+            z-index: 1040;
+        }
+
+        .product-image.expanded .product-badge,
+        .product-image.expanded > div:not(img) {
+            display: none !important;
+        }
+    </style>
 </head>
 <body>
     <!-- ========== NAVIGATION ========== -->
@@ -95,7 +135,7 @@
                 <div class="col-lg-4 col-md-6 scroll-animate">
                     <div class="product-card">
                         <div class="product-image">
-                            <img src="logo.png" alt="Regular gypsum board panel on a product card with صفا لتوريدات الأسقف المعلقة branding and a bestseller badge" style="width: 100%; height: 100%; object-fit: cover;">
+                            <img src="SAFA D1.png" alt="Regular gypsum board panel on a product card with صفا لتوريدات الأسقف المعلقة branding and a bestseller badge" style="width: 100%; height: 100%; object-fit: cover;">
                             <span class="product-badge">الأكثر مبيعاً</span>
                         </div>
                         <div class="product-info">
@@ -107,8 +147,8 @@
                             </div>
                             <div class="product-pricing">
                                 <div>
-                                    <div class="product-price">185 ج.م</div>
-                                    <div class="product-old-price">210 ج.م</div>
+                                    <div class="product-price">370 ج.م</div>
+                                    <div class="product-old-price">385 ج.م</div>
                                 </div>
                                 <span class="product-stock">متوفر</span>
                             </div>
@@ -116,7 +156,7 @@
                                 <a href="https://wa.me/201063065388?text=مرحباً، أرغب في طلب منتج جيبسوم بورد عادي من صفا لتوريدات الأسقف المعلقة" target="_blank" class="btn btn-whatsapp">
                                     <i class="fab fa-whatsapp"></i> طلب
                                 </a>
-                                <a href="knauf.html" class="btn btn-orange">عرض المزيد</a>
+                                <!-- <a href="knauf.html" class="btn btn-orange">عرض المزيد</a> -->
                             </div>
                         </div>
                     </div>
@@ -126,20 +166,20 @@
                 <div class="col-lg-4 col-md-6 scroll-animate">
                     <div class="product-card">
                         <div class="product-image">
-                            <img src="logo.png" alt="Fire-resistant gypsum board panel on a product card with صفا لتوريدات الأسقف المعلقة branding and a fire-resistant badge" style="width: 100%; height: 100%; object-fit: cover;">
-                            <span class="product-badge">مقاوم للحريق</span>
+                            <img src="TAM D20.png" alt="Fire-resistant gypsum board panel on a product card with صفا لتوريدات الأسقف المعلقة branding and a fire-resistant badge" style="width: 100%; height: 100%; object-fit: cover;">
+                            <span class="product-badge">مقاوم للحريق و الرطوبة</span>
                         </div>
                         <div class="product-info">
-                            <h3 class="product-name">جيبسوم بورد مقاوم للحريق</h3>
-                            <p class="product-description">لوح جيبسوم معالج بخواص مقاومة للحريق</p>
+                            <h3 class="product-name">جيبسوم بورد مقاوم للحريق و الرطوبة</h3>
+                            <p class="product-description">لوح جيبسوم معالج بخواص مقاومة للحريق والرطوبة</p>
                             <div class="product-specs">
                                 <span class="spec-item"><i class="fas fa-ruler"></i> 2.7 × 1.2 م</span>
                                 <span class="spec-item"><i class="fas fa-weight"></i> 15 مم</span>
                             </div>
                             <div class="product-pricing">
                                 <div>
-                                    <div class="product-price">245 ج.م</div>
-                                    <div class="product-old-price">280 ج.م</div>
+                                    <div class="product-price">450 ج.م</div>
+                                    <div class="product-old-price">465 ج.م</div>
                                 </div>
                                 <span class="product-stock">متوفر</span>
                             </div>
@@ -147,6 +187,7 @@
                                 <a href="https://wa.me/201063065388?text=مرحباً، أرغب في طلب منتج جيبسوم بورد مقاوم للحريق من صفا لتوريدات الأسقف المعلقة" target="_blank" class="btn btn-whatsapp">
                                     <i class="fab fa-whatsapp"></i> طلب
                                 </a>
+                                <!-- <a href="knauf.html" class="btn btn-orange">عرض المزيد</a> -->
                             </div>
                         </div>
                     </div>
@@ -156,20 +197,20 @@
                 <div class="col-lg-4 col-md-6 scroll-animate">
                     <div class="product-card">
                         <div class="product-image">
-                            <img src="logo.png" alt="Moisture-resistant gypsum board panel on a product card with صفا لتوريدات الأسقف المعلقة branding and a moisture-resistant badge" style="width: 100%; height: 100%; object-fit: cover;">
-                            <span class="product-badge">مقاوم للرطوبة</span>
+                            <img src="TAM D18.png" alt="Moisture-resistant gypsum board panel on a product card with صفا لتوريدات الأسقف المعلقة branding and a moisture-resistant badge" style="width: 100%; height: 100%; object-fit: cover;">
+                            <span class="product-badge">صاج</span>
                         </div>
                         <div class="product-info">
-                            <h3 class="product-name">جيبسوم بورد مقاوم للرطوبة</h3>
-                            <p class="product-description">لوح جيبسوم بورد للمناطق الرطبة والدافئة</p>
+                            <h3 class="product-name">صاج صيني درجة اولي</h3>
+                            <p class="product-description">(مسمار - تيش - اكمن - صمولة - فيبر)</p>
                             <div class="product-specs">
                                 <span class="spec-item"><i class="fas fa-ruler"></i> 2.7 × 1.2 م</span>
                                 <span class="spec-item"><i class="fas fa-weight"></i> 15 مم</span>
                             </div>
                             <div class="product-pricing">
                                 <div>
-                                    <div class="product-price">265 ج.م</div>
-                                    <div class="product-old-price">305 ج.م</div>
+                                    <div class="product-price">يتم تحديد السعر اثناء الطلب</div>
+                                    <!-- <div class="product-old-price">305 ج.م</div> -->
                                 </div>
                                 <span class="product-stock">متوفر</span>
                             </div>
@@ -186,7 +227,7 @@
                 <div class="col-lg-4 col-md-6 scroll-animate">
                     <div class="product-card">
                         <div class="product-image">
-                            <img src="logo.png" alt="مسامير وتثبيتات" style="width: 100%; height: 100%; object-fit: cover;">
+                            <img src="TAM D4.png" alt="مسامير وتثبيتات" style="width: 100%; height: 100%; object-fit: cover;">
                             <div style="background: linear-gradient(135deg, #FF6B00 0%, #FFA500 100%); width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 80px; color: white; opacity: 0.85;">
                                 <i class="fas fa-hammer"></i>
                             </div>
@@ -201,8 +242,8 @@
                             </div>
                             <div class="product-pricing">
                                 <div>
-                                    <div class="product-price">45 ج.م</div>
-                                    <div class="product-old-price">55 ج.م</div>
+                                    <div class="product-price">يتم تحديد السعر اثناء الطلب</div>
+                                    <!-- <div class="product-old-price">55 ج.م</div> -->
                                 </div>
                                 <span class="product-stock">متوفر</span>
                             </div>
@@ -219,7 +260,7 @@
                 <div class="col-lg-4 col-md-6 scroll-animate">
                     <div class="product-card">
                         <div class="product-image">
-                            <img src="logo.png" alt="معجون الجدران" style="width: 100%; height: 100%; object-fit: cover;">
+                            <img src="TAM D5.jpg" alt="معجون الجدران" style="width: 100%; height: 100%; object-fit: cover;">
                             <div style="background: linear-gradient(135deg, #D4A017 0%, #8B7500 100%); width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 80px; color: white; opacity: 0.85;">
                                 <i class="fas fa-paste"></i>
                             </div>
@@ -234,8 +275,8 @@
                             </div>
                             <div class="product-pricing">
                                 <div>
-                                    <div class="product-price">75 ج.م</div>
-                                    <div class="product-old-price">90 ج.م</div>
+                                    <div class="product-price">يتم تحديد السعر اثناء الطلب</div>
+                                    <!-- <div class="product-old-price">90 ج.م</div> -->
                                 </div>
                                 <span class="product-stock">متوفر</span>
                             </div>
@@ -252,7 +293,7 @@
                 <div class="col-lg-4 col-md-6 scroll-animate">
                     <div class="product-card">
                         <div class="product-image">
-                            <img src="logo.png" alt="حزمة التشطيب الكاملة" style="width: 100%; height: 100%; object-fit: cover;">
+                            <img src="TAM D6.png" alt="حزمة التشطيب الكاملة" style="width: 100%; height: 100%; object-fit: cover;">
                             <span class="product-badge">عرض خاص</span>
                         </div>
                         <div class="product-info">
@@ -264,8 +305,8 @@
                             </div>
                             <div class="product-pricing">
                                 <div>
-                                    <div class="product-price">1500 ج.م</div>
-                                    <div class="product-old-price">2100 ج.م</div>
+                                    <div class="product-price">يتم تحديد السعر اثناء الطلب</div>
+                                    <!-- <div class="product-old-price">2100 ج.م</div> -->
                                 </div>
                                 <span class="product-stock">محدود</span>
                             </div>
@@ -678,7 +719,7 @@
             const whatsappMessage = `مرحباً صفا لتوريدات الأسقف المعلقة\n\nاسمي: ${name}\nرقم الهاتف: ${phone}\nالبريد: ${email}\nالموضوع: ${subject}\n\nالرسالة:\n${message}`;
             
             const encodedMessage = encodeURIComponent(whatsappMessage);
-            window.open(`https://wa.me/201094874798?text=${encodedMessage}`, '_blank');
+            window.open(`https://wa.me/201063065388?text=${encodedMessage}`, '_blank');
             
             // Reset form
             this.reset();
