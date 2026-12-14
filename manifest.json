@@ -1,0 +1,23 @@
+{
+  "name": "صفا لتوريدات الأسقف المعلقة",
+  "short_name": "صفا جبس بورد",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#123b78",
+  "description": "توريد وتنفيذ الأسقف المعلقة والجبسوم بورد والديكورات في قنا ومصر",
+  "icons": [
+    {
+      "src": "logo-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "logo-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
